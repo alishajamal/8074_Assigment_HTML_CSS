@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox - Align-Content</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe Print', 'Comic Sans MS', cursive, sans-serif;
+      background: #ffffff;
+      color: #555;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .demo-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px 30px;
+      max-width: 600px;
+      width: 100%;
+      justify-content: center;
+    }
+
+    .demo-card {
+      width: 260px;
+    }
+
+    .label {
+      font-size: 16px;
+      color: #777;
+      margin-bottom: 6px;
+      font-style: italic;
+    }
+
+    
+    .flex-box {
+      display: flex;
+      flex-wrap: wrap;             
+      gap: 6px;
+      width: 260px;
+      height: 230px;
+      padding: 8px;
+      background: #e9e9e9;
+      border: 2px solid #9e9e9e;
+    }
+
+
+    .item {
+      width: 42px;
+      min-height: 38px;
+      background: #1fa3e0;
+      color: #0b4f6e;
+      font-size: 16px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    
+    .ac-start   { align-content: flex-start; }
+    .ac-end     { align-content: flex-end; }
+    .ac-center  { align-content: center; }
+    .ac-stretch { align-content: stretch; }
+    .ac-around  { align-content: space-around; }
+    .ac-between { align-content: space-between; }
+
+    .ac-stretch .item {
+      align-items: flex-start;
+      padding-top: 6px;
+    }
+
+    .page-title {
+      margin-top: 28px;
+      font-size: 28px;
+      color: #333;
+      font-weight: 400;
+    }
+  </style>
+</head>
+<body>
+  <div class="demo-grid">
+    <div class="demo-card">
+      <div class="label">flex-start</div>
+      <div class="flex-box ac-start">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div>
+        <div class="item">6</div><div class="item">7</div><div class="item">8</div><div class="item">9</div><div class="item">10</div>
+        <div class="item">11</div><div class="item">12</div>
+      </div>
+    </div>
+
+  
+    <div class="demo-card">
+      <div class="label">flex-end</div>
+      <div class="flex-box ac-end">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div>
+        <div class="item">6</div><div class="item">7</div><div class="item">8</div><div class="item">9</div><div class="item">10</div>
+        <div class="item">11</div><div class="item">12</div>
+      </div>
+    </div>
+    
+    <div class="demo-card">
+      <div class="label">center</div>
+      <div class="flex-box ac-center">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div>
+        <div class="item">6</div><div class="item">7</div><div class="item">8</div><div class="item">9</div><div class="item">10</div>
+        <div class="item">11</div><div class="item">12</div>
+      </div>
+    </div>
+
+
+    <div class="demo-card">
+      <div class="label">stretch</div>
+      <div class="flex-box ac-stretch">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div>
+        <div class="item">6</div><div class="item">7</div><div class="item">8</div><div class="item">9</div><div class="item">10</div>
+        <div class="item">11</div><div class="item">12</div>
+      </div>
+    </div>
+
+
+    <div class="demo-card">
+      <div class="label">space-around</div>
+      <div class="flex-box ac-around">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div>
+        <div class="item">6</div><div class="item">7</div><div class="item">8</div><div class="item">9</div><div class="item">10</div>
+        <div class="item">11</div><div class="item">12</div>
+      </div>
+    </div>
+
+
+    <div class="demo-card">
+      <div class="label">space-between</div>
+      <div class="flex-box ac-between">
+        <div class="item">1</div><div class="item">2</div><div class="item">3</div><div class="item">4</div><div class="item">5</div>
+        <div class="item">6</div><div class="item">7</div><div class="item">8</div><div class="item">9</div><div class="item">10</div>
+        <div class="item">11</div><div class="item">12</div>
+      </div>
+    </div>
+  </div>
+
+  <h1 class="page-title">Align-Content</h1>
+</body>
+</html>
