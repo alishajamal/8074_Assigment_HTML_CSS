@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox Assignment - 8074</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f6f9;
+      color: #222;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+    }
+    .hub {
+      max-width: 720px;
+      width: 100%;
+    }
+    h1 { margin-bottom: 8px; }
+    p { color: #555; margin-bottom: 24px; }
+    .grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+    a.card {
+      flex: 1 1 300px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: inherit;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+      border: 1px solid #e5e7eb;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+    a.card:hover {
+      transform: translateY(-2px);
+      border-color: #29a3dc;
+    }
+    .card h2 { font-size: 16px; margin-bottom: 6px; color: #1d7ca8; }
+    .card span { font-size: 13px; color: #666; }
+  </style>
+</head>
+<body>
+  <div class="hub">
+    <h1>Flexbox Practice Assignment</h1>
+    <p>Select a layout below to view the recreated HTML &amp; CSS design.</p>
+    <div class="grid">
+      <a class="card" href="01-align-content.html">
+        <h2>1. Align-Content</h2>
+        <span>6 multi-line flex wrapping demos (1–12)</span>
+      </a>
+      <a class="card" href="02-align-items.html">
+        <h2>2. Align-Items</h2>
+        <span>Stretch, start, end, center &amp; baseline</span>
+      </a>
+      <a class="card" href="03-justify-content.html">
+        <h2>3. Justify-Content</h2>
+        <span>Main-axis distribution across 6 containers</span>
+      </a>
+      <a class="card" href="04-pill-navbar.html">
+        <h2>4. Floating Pill Navbar</h2>
+        <span>Minimal dark navigation bar with contact pill</span>
+      </a>
+      <a class="card" href="05-overview-dashboard.html">
+        <h2>5. Overview Dashboard</h2>
+        <span>Sidebar, KPI cards &amp; dual-line chart</span>
+      </a>
+      <a class="card" href="06-syncfusion-dashboard.html">
+        <h2>6. Syncfusion Dashboard Layout</h2>
+        <span>KPI banner, table, map, bar chart &amp; gauges</span>
+      </a>
+    </div>
+  </div>
+</body>
+</html>
