@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox - Align-Items</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #ffffff;
+      padding: 20px;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    h2 {
+      color: #f3a712;
+      font-size: 20px;
+      margin: 22px 0 6px;
+    }
+    .container {
+      display: flex;
+      gap: 24px;
+      height: 120px;
+      padding: 10px 14px;
+      background: #33b5e5;
+      position: relative;
+    }
+    .box {
+      width: 84px;
+      background: #f5f5f5;
+      color: #000;
+      font-size: 24px;
+      text-align: center;
+      padding: 14px 10px;
+    }
+    .ai-stretch  { align-items: stretch; }
+    .ai-start    { align-items: flex-start; }
+    .ai-end      { align-items: flex-end; }
+    .ai-center   { align-items: center; }
+    .ai-baseline {
