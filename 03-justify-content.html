@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flexbox - Justify-Content</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: Georgia, 'Times New Roman', serif;
+      background: #ffffff;
+      padding: 20px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h2 {
+      color: #f3a712;
+      font-size: 18px;
+      margin: 22px 0 8px;
+    }
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px 8px;
+      background: #33b5e5;
+      min-height: 76px;
+    }
+    .box {
+      width: 52px;
+      height: 52px;
+      background: #f5f5f5;
+      color: #000;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .jc-start   { justify-content: flex-start; }
+    .jc-end     { justify-content: flex-end; }
+    .jc-center  { justify-content: center; }
+    .jc-between { justify-content: space-between; }
+    .jc-around  { justify-content: space-around; }
+    .jc-evenly  { justify-content: space-evenly; }
+  </style>
+</head>
+<body>
+  <h2>Justify-Content: Flex-Start;</h2>
+  <div class="container jc-start">
+    <div class="box">A</div><div class="box">B</div><div class="box">C</div><div class="box">D</div><div class="box">E</div>
+  </div>
+
+  <h2>Justify-Content: Flex-End;</h2>
+  <div class="container jc-end">
+    <div class="box">A</div><div class="box">B</div><div class="box">C</div><div class="box">D</div><div class="box">E</div>
+  </div>
+
+  <h2>Justify-Content: Center;</h2>
+  <div class="container jc-center">
+    <div class="box">A</div><div class="box">B</div><div class="box">C</div><div class="box">D</div><div class="box">E</div>
+  </div>
+
+  <h2>Justify-Content: Space-Between;</h2>
+  <div class="container jc-between">
+    <div class="box">A</div><div class="box">B</div><div class="box">C</div><div class="box">D</div><div class="box">E</div>
+  </div>
+
+  <h2>Justify-Content: Space-Around;</h2>
+  <div class="container jc-around">
+    <div class="box">A</div><div class="box">B</div><div class="box">C</div><div class="box">D</div><div class="box">E</div>
+  </div>
+
+  <h2>Justify-Content: Space-Evenly;</h2>
+  <div class="container jc-evenly">
+    <div class="box">A</div><div class="box">B</div><div class="box">C</div><div class="box">D</div><div class="box">E</div>
+  </div>
+</body>
+</html>
